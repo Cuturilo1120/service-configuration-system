@@ -1,0 +1,119 @@
+{
+	"info": {
+		"_postman_id": "9701ca74-ecf9-46ed-842d-4d1ca9de7796",
+		"name": "Trello",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31537046"
+	},
+	"item": [
+		{
+			"name": "POST for Project",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"New Project\",\r\n  \"expectedEndDate\": \"2024-12-31T00:00:00Z\",\r\n  \"minMembers\": 1,\r\n  \"maxMembers\": 5\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/project/create",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"project",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT for Project",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"New Project\",\r\n  \"expectedEndDate\": \"2024-12-31T00:00:00Z\",\r\n  \"minMembers\": 1,\r\n  \"maxMembers\": 5\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/project/create",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"project",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET for Project",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/project?id=67266757096b989cdba1b341",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"project"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "67266757096b989cdba1b341"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET for Project Copy",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/project/delete?id=67266757096b989cdba1b341",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"project",
+						"delete"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "67266757096b989cdba1b341"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
