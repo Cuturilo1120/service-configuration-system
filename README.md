@@ -1,3 +1,3 @@
 # alatiProjekat
 
-test tekst napisan od strane Marka :)
+### Project is currently on /develop
